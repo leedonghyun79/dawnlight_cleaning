@@ -24,32 +24,36 @@ const icons = [
 
 type Reason = {
   title: string;
-  // 카드에서 크게 보여줄 핵심 수치. prefix/suffix는 작게, value는 크게 표시된다.
-  highlight: { prefix?: string; value: string; suffix?: string };
+  // 카드에서 크게 보여줄 핵심 수치. 숫자(value)는 크게, 단위(unit)는 작게 붙는다.
+  value: string;
+  unit?: string;
   description: string;
 };
 
-// TODO: highlight 수치는 임시값. 실제 체크 항목 수, A/S 기간, 보험 보장 한도로 교체 필요.
+// TODO: 수치는 임시값. 실제 체크 항목 수, A/S 기간, 보험 보장 한도로 교체 필요.
 const reasons: Reason[] = [
   {
+    value: '120',
+    unit: '개',
     title: '공간별 체크 항목',
-    highlight: { value: '120', suffix: '개 항목' },
-    description: '공간 유형마다 정해진 체크리스트로 놓치는 곳 없이 작업해요.',
+    description: '공간 유형별 체크리스트로 빠짐없이 작업해요.',
   },
   {
-    title: '정직한 견적',
-    highlight: { prefix: '추가 비용', value: '0원' },
-    description: '현장 확인 후 확정한 견적 그대로, 작업 중 추가 청구는 없어요.',
+    value: '무료',
+    title: '방문 견적',
+    description: '현장을 직접 보고 견적 내고, 변동은 미리 안내해요.',
   },
   {
-    title: '사후 A/S 보장',
-    highlight: { value: '7일', suffix: ' 이내 재방문' },
-    description: '미흡한 부분이 있으면 다시 방문해 무료로 보완해 드려요.',
+    value: '7',
+    unit: '일',
+    title: '무료 A/S 재방문',
+    description: '작업 후 7일 안에 미흡한 곳을 다시 보완해요.',
   },
   {
-    title: '배상보험 가입',
-    highlight: { prefix: '최대', value: '1억', suffix: '원 보장' },
-    description: '작업 중 생길 수 있는 파손까지 보험으로 책임져요.',
+    value: '1',
+    unit: '억 원',
+    title: '배상보험 보장',
+    description: '작업 중 생긴 파손은 최대 1억 원까지 보상해요.',
   },
 ];
 
@@ -88,14 +92,9 @@ export default function Guarantee() {
                 </span>
               </div>
 
-              <p className="text-navy mb-3 break-keep">
-                {reason.highlight.prefix && (
-                  <span className="text-base font-semibold mr-1">{reason.highlight.prefix}</span>
-                )}
-                <span className="text-4xl font-bold tracking-tight tabular-nums">{reason.highlight.value}</span>
-                {reason.highlight.suffix && (
-                  <span className="text-base font-semibold">{reason.highlight.suffix}</span>
-                )}
+              <p className="flex items-baseline gap-1 text-navy mb-4">
+                <span className="text-5xl font-bold tracking-tight tabular-nums leading-none">{reason.value}</span>
+                {reason.unit && <span className="text-xl font-bold">{reason.unit}</span>}
               </p>
 
               <h3 className="text-h4 mb-2">{reason.title}</h3>
