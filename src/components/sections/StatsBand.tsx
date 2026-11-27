@@ -64,11 +64,11 @@ function CountUp({ value, duration = 1600 }: { value: string; duration?: number 
 
 export default function StatsBand() {
   return (
-    <section className="bg-navy py-24 md:py-32">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <dl className="grid grid-cols-3 gap-4 md:gap-8 text-center">
+    <section className="bg-navy h-[300px] flex items-center">
+      <div className="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <dl className="grid grid-cols-3 text-center divide-x divide-white/15">
           {stats.map((stat) => (
-            <div key={stat.label}>
+            <div key={stat.label} className="px-2 md:px-6 py-2">
               <CountUp value={stat.value} />
               <dd className="text-base text-sky mt-3">{stat.label}</dd>
             </div>

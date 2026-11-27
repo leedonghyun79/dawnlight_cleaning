@@ -35,11 +35,11 @@ export default function Hero() {
         <div id="hero-content" className="text-left max-w-2xl">
           <h1 className="text-[clamp(1.75rem,8vw,3rem)] md:text-5xl lg:text-6xl font-bold leading-tight text-white mb-6 drop-shadow-sm break-keep">
             맡기는 순간부터<br />
-            마음이 가벼워집니다
+            걱정 없이
           </h1>
           <p className="text-xl md:text-2xl leading-relaxed text-white/90 mb-10 break-keep text-balance">
-            누적 12,000건의 공간을 정돈해 왔습니다. 집이든 사무실이든 공사 현장이든, 맡겨 주신 공간을
-            정해진 기준에 맞춰 끝까지 챙깁니다. 맡긴 뒤 걱정할 일이 없도록요.
+            누적 12,000건의 공간을 정돈해 왔습니다.<br />
+            입주 청소부터 준공 청소까지, 정해진 기준대로 끝까지 챙깁니다.
           </p>
 
           {/* Buttons */}
