@@ -9,9 +9,14 @@ const config: Config = {
     extend: {
       colors: {
         navy: "#1E3A5F",
-        sky: "#E8F0F7",
-        "text-dark": "#2C3E50",
-        "text-muted": "#5F6B7A",
+        sky: "#EEF5FB",
+        // 포인트 색 '새벽빛 앰버': 주요 버튼·강조에만 쓴다. 흰 배경 위 글자색으로는 쓰지 않는다(대비 부족).
+        dawn: {
+          DEFAULT: "#F2A33A",
+          dark: "#E08F1F",
+        },
+        "text-dark": "#1F2329",
+        "text-muted": "#5C6169",
         border: "#E0E8F0",
       },
       spacing: {
@@ -38,9 +43,15 @@ const config: Config = {
       },
       // 최소 폰트 크기 15px: text-xs / text-sm 모두 15px로 상향, 본문(text-base) 18px
       fontSize: {
-        xs: ["15px", { lineHeight: "1.5" }],
-        sm: ["15px", { lineHeight: "1.5" }],
-        base: ["18px", { lineHeight: "1.6" }],
+        xs: ["15px", { lineHeight: "1.3" }],
+        sm: ["15px", { lineHeight: "1.3" }],
+        base: ["18px", { lineHeight: "1.3" }],
+        // 사이트 전체 줄 간격 1.3 통일 (크기는 Tailwind 기본값 유지)
+        lg: ["1.125rem", { lineHeight: "1.3" }],
+        xl: ["1.25rem", { lineHeight: "1.3" }],
+        "2xl": ["1.5rem", { lineHeight: "1.3" }],
+        "3xl": ["1.875rem", { lineHeight: "1.3" }],
+        "4xl": ["2.25rem", { lineHeight: "1.3" }],
       },
     },
   },

@@ -10,7 +10,7 @@ export default function Location() {
             href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(company.address)}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-sm font-semibold text-navy hover:underline"
+            className="text-sm font-semibold text-text-dark hover:underline"
           >
             지도 크게 보기
           </a>

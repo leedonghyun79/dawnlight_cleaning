@@ -24,21 +24,21 @@ export default function Hero() {
         priority
         sizes="100vw"
         className="object-cover object-[85%_center] md:object-center"
-        quality={85}
+        quality={90}
       />
-      <div className="absolute inset-0 bg-navy/35 md:bg-transparent" aria-hidden="true" />
-      <div className="absolute inset-0 bg-gradient-to-r from-navy/80 via-navy/40 to-transparent" aria-hidden="true" />
-      <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-navy/60 to-transparent" aria-hidden="true" />
+      {/* 덮개는 글씨가 읽힐 만큼만 깔고, 아침 햇살 사진의 밝기는 살린다 */}
+      <div className="absolute inset-0 bg-navy/25 md:bg-transparent" aria-hidden="true" />
+      <div className="absolute inset-0 bg-gradient-to-r from-navy/60 via-navy/20 to-transparent" aria-hidden="true" />
+      <div className="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-navy/45 to-transparent" aria-hidden="true" />
 
       {/* Content */}
       <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div id="hero-content" className="text-left max-w-2xl">
-          <h1 className="text-[clamp(1.75rem,8vw,3rem)] md:text-5xl lg:text-6xl font-bold leading-tight text-white mb-6 drop-shadow-sm break-keep">
+          <h1 className="text-[clamp(1.75rem,8vw,3rem)] md:text-5xl lg:text-6xl font-bold leading-[1.3] text-white mb-6 drop-shadow-sm break-keep">
             맡기는 순간부터<br />
             걱정 없이
           </h1>
-          <p className="text-xl md:text-2xl leading-relaxed text-white/90 mb-10 break-keep text-balance">
-            누적 12,000건의 공간을 정돈해 왔습니다.<br />
+          <p className="text-xl md:text-2xl leading-[1.3] text-white/90 mb-10 break-keep text-balance drop-shadow-sm">
             입주 청소부터 준공 청소까지, 정해진 기준대로 끝까지 챙깁니다.
           </p>
 
@@ -51,7 +51,7 @@ export default function Hero() {
               견적 문의하기
             </button>
             <a href="/portfolio">
-              <button className="px-8 py-4 bg-white text-navy rounded-md font-semibold hover:bg-sky transition-colors text-lg">
+              <button className="px-8 py-4 bg-white text-text-dark rounded-md font-semibold hover:bg-sky transition-colors text-lg">
                 작업 사례 보기
               </button>
             </a>

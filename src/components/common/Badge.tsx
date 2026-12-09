@@ -9,7 +9,7 @@ interface BadgeProps extends React.HTMLAttributes<HTMLSpanElement> {
 export default function Badge({ variant = 'primary', className, children, ...props }: BadgeProps) {
   const variantStyles = {
     primary: 'bg-navy text-white',
-    secondary: 'bg-sky text-navy',
+    secondary: 'bg-sky text-text-dark',
     outlined: 'border border-navy text-navy',
   };
 

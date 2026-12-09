@@ -22,8 +22,8 @@ export default function Button({
 
   const variantStyles = {
     primary: 'bg-navy text-white hover:bg-navy/90 hover:text-white active:scale-95',
-    secondary: 'bg-sky text-navy hover:bg-sky/80',
-    ghost: 'text-navy hover:bg-sky/50',
+    secondary: 'bg-sky text-text-dark hover:bg-sky/80',
+    ghost: 'text-text-dark hover:bg-sky/50',
   };
 
   const sizeStyles = {

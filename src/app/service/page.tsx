@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Service from '@/components/sections/Service';
+import Process from '@/components/sections/Process';
 import SubPageHero from '@/components/common/SubPageHero';
 
 export const metadata: Metadata = {
@@ -17,7 +18,8 @@ export default function ServicePage() {
         image="/images/service-commercial.webp"
         imageAlt="상업 공간에서 진행 중인 청소 작업"
       />
-      <Service />
+      <Service linkCards={false} />
+      <Process />
     </>
   );
 }

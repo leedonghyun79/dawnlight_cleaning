@@ -24,7 +24,7 @@ export default function SubPageHero({ active, title, subtitle, image, imageAlt }
   return (
     <>
       <section className="relative h-[320px] md:h-[420px] flex items-center overflow-hidden bg-navy">
-        <Image src={image} alt={imageAlt} fill priority sizes="100vw" className="object-cover" quality={85} />
+        <Image src={image} alt={imageAlt} fill priority sizes="100vw" className="object-cover" quality={90} />
         <div className="absolute inset-0 bg-gradient-to-r from-navy/85 via-navy/45 to-transparent" aria-hidden="true" />
 
         <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

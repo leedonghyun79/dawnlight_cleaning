@@ -19,7 +19,7 @@ export default function About() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-16 items-center mb-20">
           <div className="text-left">
             <h1 className="text-h2 mb-6 break-keep">공간마다 정해진 기준으로,<br />끝까지 챙깁니다</h1>
-            <p className="text-[18px] text-text-muted leading-relaxed break-keep">
+            <p className="text-[18px] text-text-muted leading-[1.5] break-keep">
               집이든 사무실이든, 맡기는 공간은 늘 조심스럽죠.
               <br />
               32평 아파트부터 800평 오피스까지, 공간마다 정해진 체크 항목으로.
@@ -34,6 +34,7 @@ export default function About() {
                 src="/images/brand-team.webp"
                 alt="실내 공간을 꼼꼼하게 관리하는 전문 청소 작업을 표현한 이미지"
                 fill
+                quality={90}
                 sizes="(max-width: 767px) calc(100vw - 32px), 576px"
                 className="object-cover object-center"
               />

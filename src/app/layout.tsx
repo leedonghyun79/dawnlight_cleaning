@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: "새벽빛 청소 | 청소 서비스",
   description: "공간마다 정해진 기준으로, 끝까지 챙깁니다. 32평 아파트부터 800평 오피스까지 맡겨주세요.",
   icons: {
-    icon: [{ url: "/images/logo-mark.svg?v=2", type: "image/svg+xml" }],
+    icon: [{ url: "/images/logo-mark.svg?v=3", type: "image/svg+xml" }],
     shortcut: "/images/favicon.ico?v=2",
   },
 };

@@ -3,12 +3,21 @@ export type PortfolioCategory = 'all' | 'move-in' | 'residential' | 'commercial'
 export interface PortfolioItem {
   id: string;
   title: string;
-  category: PortfolioCategory;
+  category: Exclude<PortfolioCategory, 'all'>;
   image: string;
   size: string;
   duration: string;
   description: string;
 }
+
+// 카드 위에 표시할 청소 종류 이름
+export const categoryLabels: Record<PortfolioItem['category'], string> = {
+  'move-in': '입주청소',
+  residential: '거주청소',
+  commercial: '사업장청소',
+  construction: '준공청소',
+  maintenance: '정기관리',
+};
 
 export const portfolio: PortfolioItem[] = [
   {

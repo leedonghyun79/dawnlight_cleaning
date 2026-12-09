@@ -10,6 +10,7 @@ html {
 
 body {
   @apply bg-white text-text-dark;
+  line-height: 1.3;
 }
 
 .hero-background-motion {
@@ -34,7 +35,8 @@ body {
 }
 
 a {
-  @apply text-navy hover:text-navy/80 transition-colors duration-200;
+  color: inherit;
+  @apply transition-colors duration-200;
 }
 
 @layer utilities {

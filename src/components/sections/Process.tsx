@@ -54,7 +54,7 @@ export default function Process() {
               />
               <p className="text-5xl font-bold text-sky/60 leading-none mb-4">{step.number}</p>
               <h3 className="text-h4 mb-2 text-white">{step.title}</h3>
-              <p className="text-base text-white/75 leading-relaxed break-keep">{step.description}</p>
+              <p className="text-base text-white/75 leading-[1.3] break-keep">{step.description}</p>
             </li>
           ))}
         </ol>

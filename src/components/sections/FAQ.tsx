@@ -10,7 +10,9 @@ export default function FAQ() {
           <h2 className="text-h2 mb-8">맡기기 전에 자주 묻는 질문</h2>
         </div>
 
-        <Accordion items={faqs} defaultOpenId={faqs[0]?.id} />
+        <div className="max-w-4xl mx-auto">
+          <Accordion items={faqs} defaultOpenId={faqs[0]?.id} />
+        </div>
 
         <div className="text-center mt-12">
           <Button variant="primary" size="lg" asLink href="/contact#inquiry-form">
